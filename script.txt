@@ -1,0 +1,4 @@
+0.0: First, we define the process of collecting user events from the website.
+3.5: Then the pipeline transforms raw clicks into structured sessions.
+7.0: This is like turning scattered stars into a recognizable constellation.
+10.5: The key insight is that retention can grow after better onboarding.
